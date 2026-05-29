@@ -1,0 +1,5 @@
+node_modules/
+scripts/
+*.heic
+*.HEIC
+.DS_Store
