@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node scripts/compress-photos.js)",
+      "Bash(npx vercel *)",
+      "Bash(git init *)",
+      "Bash(git checkout *)",
+      "Bash(git add *)",
+      "Bash(npx wrangler *)",
+      "Bash(gh auth *)",
+      "Bash(winget install *)",
+      "Bash(npx netlify-cli *)",
+      "Bash(git config *)",
+      "Bash(git commit *)",
+      "Bash(git remote *)",
+      "Bash(git push *)",
+      "Bash(npm install *)",
+      "Bash(npm list *)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" -X POST -H \"Accept: application/vnd.github+json\" https://api.github.com/repos/mik1134/time-album/pages -d '{\"source\":{\"branch\":\"main\",\"path\":\"/\"}}')",
+      "Bash(mkdir -p \"d:/intership/.github/workflows\")",
+      "Bash(curl -s https://api.github.com/repos/mik1134/time-album/actions/runs)"
+    ],
+    "additionalDirectories": [
+      "d:\\intership\\.github"
+    ]
+  }
+}
